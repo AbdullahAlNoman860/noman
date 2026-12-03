@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+
+{% block title %}Projects | Abdullah Al Noman{% endblock %}
+
+{% block content %}
+<section class="section">
+  <div class="container">
+    <div class="section-header">
+      <div>
+        <p class="eyebrow">Portfolio</p>
+        <h1>Projects</h1>
+      </div>
+      <div class="filter-group" role="group" aria-label="Filter projects">
+        <button class="filter-btn active" data-filter="all" type="button">All</button>
+        <button class="filter-btn" data-filter="fullstack" type="button">Full-Stack</button>
+        <button class="filter-btn" data-filter="frontend" type="button">Frontend</button>
+      </div>
+    </div>
+
+    <div class="cards-grid">
+      <article class="card project-card" data-category="fullstack">
+        <span class="tag">Django / Full-Stack</span>
+        <h3>E-Commerce Web App</h3>
+        <p>Product listings, cart functionality, user accounts, and database-backed order handling.</p>
+        <a href="https://github.com/AbdullahAlNoman860" target="_blank" rel="noopener noreferrer" class="text-link">
+          View on GitHub
+        </a>
+      </article>
+
+      <article class="card project-card" data-category="fullstack">
+        <span class="tag">Python / Django</span>
+        <h3>Management &amp; Portal System</h3>
+        <p>Structured CRUD workflows, role-aware views, and clean server-rendered templates.</p>
+        <a href="https://github.com/AbdullahAlNoman860" target="_blank" rel="noopener noreferrer" class="text-link">
+          View on GitHub
+        </a>
+      </article>
+
+      <article class="card project-card" data-category="frontend">
+        <span class="tag">HTML / CSS / JS</span>
+        <h3>Responsive Web Interfaces</h3>
+        <p>Multi-page layouts, mobile navigation menus, and interactive UI components.</p>
+        <a href="https://github.com/AbdullahAlNoman860" target="_blank" rel="noopener noreferrer" class="text-link">
+          View on GitHub
+        </a>
+      </article>
+    </div>
+  </div>
+</section>
+{% endblock %}

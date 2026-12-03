@@ -1,0 +1,168 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abdullah Al Noman | Full-Stack Developer</title>
+  <link rel="stylesheet" href="{% static 'Home/portfolio.css' %}" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#top" class="brand">Noman<span>.dev</span></a>
+      <button id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        Menu
+      </button>
+      <nav id="nav-links" class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">Full-Stack Developer</p>
+          <h1>Abdullah Al Noman</h1>
+          <p class="lead">
+            Building practical web applications with Python, Django, HTML, CSS, and JavaScript.
+            Focused on clean backend architecture, responsive interfaces, and reliable database workflows.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#contact" class="btn btn-secondary">Contact Me</a>
+          </div>
+        </div>
+        <aside class="status-card" aria-label="Developer summary">
+          <p class="card-label">Current Stack</p>
+          <ul class="stack-list">
+            <li><strong>Backend:</strong> Python, Django, PostgreSQL</li>
+            <li><strong>Frontend:</strong> HTML5, CSS3, JavaScript</li>
+            <li><strong>Workflow:</strong> Git, VS Code, REST &amp; Templates</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2>About Me</h2>
+        <p class="section-intro">
+          I Am Abdullah Al Noman, A Full-Stack Web Developer Working With Python and Django on the Backend
+          and HTML, CSS, and JavaScript on the Frontend. I enjoy turning ideas into structured, responsive,
+          and maintainable Web Applications.
+        </p>
+      </div>
+    </section>
+
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <h2>Core Skills</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <h3>Python &amp; Django</h3>
+            <p>Views, models, forms, authentication, ORM queries, and server-rendered web apps.</p>
+          </article>
+          <article class="card">
+            <h3>HTML &amp; CSS</h3>
+            <p>Semantic markup, responsive layouts with CSS Grid and Flexbox, and clean UI components.</p>
+          </article>
+          <article class="card">
+            <h3>JavaScript</h3>
+            <p>DOM interaction, form validation, navigation state, and dynamic client-side behavior.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Selected Projects</h2>
+          <div class="filter-group" role="group" aria-label="Filter projects">
+            <button class="filter-btn active" data-filter="all" type="button">All</button>
+            <button class="filter-btn" data-filter="fullstack" type="button">Full-Stack</button>
+            <button class="filter-btn" data-filter="frontend" type="button">Frontend</button>
+          </div>
+        </div>
+
+        <div class="cards-grid">
+          <article class="card project-card" data-category="fullstack">
+            <span class="tag">Python / Django</span>
+            <h3>Storefront &amp; Order Workflow</h3>
+            <p>Product catalog, cart actions, user sessions, and relational database models in Django.</p>
+            <a href="https://github.com/AbdullahAlNoman860" target="_blank" rel="noopener noreferrer" class="text-link">
+              Explore on GitHub
+            </a>
+          </article>
+
+          <article class="card project-card" data-category="fullstack">
+            <span class="tag">Django / PostgreSQL</span>
+            <h3>Role-Based Management App</h3>
+            <p>Structured records, filtered views, and CRUD workflows designed for everyday operations.</p>
+            <a href="https://github.com/AbdullahAlNoman860" target="_blank" rel="noopener noreferrer" class="text-link">
+              Explore on GitHub
+            </a>
+          </article>
+
+          <article class="card project-card" data-category="frontend">
+            <span class="tag">HTML / CSS / JS</span>
+            <h3>Responsive UI Components</h3>
+            <p>Mobile-friendly navigation, interactive controls, and clean card layouts built from scratch.</p>
+            <a href="https://github.com/AbdullahAlNoman860" target="_blank" rel="noopener noreferrer" class="text-link">
+              Explore on GitHub
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <h3>Abdullah Al Noman</h3>
+        <p>Full-Stack Developer specializing in Python, Django, HTML, CSS, and JavaScript.</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Contact &amp; Links</h3>
+        <ul class="footer-links">
+          <li>
+            <a href="https://github.com/AbdullahAlNoman860" target="_blank" rel="noopener noreferrer">
+              GitHub: AbdullahAlNoman860
+            </a>
+          </li>
+          <li>
+            <a href="https://www.facebook.com/abdullah.al.noman858/" target="_blank" rel="noopener noreferrer">
+              Facebook: abdullah.al.noman858
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Quick Message</h3>
+        <form id="contact-form" class="contact-form">
+          <input type="text" id="sender-name" name="name" placeholder="Your name" required />
+          <input type="email" id="sender-email" name="email" placeholder="Your email" required />
+          <textarea id="sender-message" name="message" rows="2" placeholder="Project or message..." required></textarea>
+          <button type="submit" class="btn btn-primary btn-sm">Send Note</button>
+          <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year">2026</span> Abdullah Al Noman. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="{% static 'Home/portfolio.js' %}" defer></script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{% block title %}Abdullah Al Noman | Full-Stack Developer{% endblock %}</title>
+  <link rel="stylesheet" href="{% static 'Home/portfolio.css' %}" />
+  {% block extra_css %}{% endblock %}
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="{% url 'home:index' %}" class="brand">Noman<span>.dev</span></a>
+      <button id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        Menu
+      </button>
+      <nav id="nav-links" class="nav-links">
+        <a href="{% url 'home:index' %}">Home</a>
+        <a href="{% url 'about:index' %}">About</a>
+        <a href="{% url 'skills:index' %}">Skills</a>
+        <a href="{% url 'projects:index' %}">Projects</a>
+        <a href="{% url 'contact:index' %}">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer id="contact-footer" class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <h3>Abdullah Al Noman</h3>
+        <p>Full-Stack Developer building web applications with Python, Django, HTML, CSS, and JavaScript.</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Quick Navigation</h3>
+        <ul class="footer-links">
+          <li><a href="{% url 'about:index' %}">About Me</a></li>
+          <li><a href="{% url 'skills:index' %}">Technical Skills</a></li>
+          <li><a href="{% url 'projects:index' %}">Projects</a></li>
+          <li><a href="{% url 'contact:index' %}">Contact Page</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Connect</h3>
+        <ul class="footer-links">
+          <li>
+            <a href="https://github.com/AbdullahAlNoman860" target="_blank" rel="noopener noreferrer">
+              GitHub: AbdullahAlNoman860
+            </a>
+          </li>
+          <li>
+            <a href="https://www.facebook.com/abdullah.al.noman858/" target="_blank" rel="noopener noreferrer">
+              Facebook: abdullah.al.noman858
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year">2026</span> Abdullah Al Noman. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="{% static 'Home/portfolio.js' %}" defer></script>
+  {% block extra_js %}{% endblock %}
+</body>
+</html>

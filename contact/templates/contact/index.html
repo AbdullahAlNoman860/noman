@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+
+{% block title %}Contact | Abdullah Al Noman{% endblock %}
+
+{% block content %}
+<section class="section">
+  <div class="container">
+    <p class="eyebrow">Contact</p>
+    <h1>Get in Touch</h1>
+    <p class="section-intro">
+      Have a project idea, internship opportunity, or question? Send a message below or connect directly on GitHub and Facebook.
+    </p>
+
+    <div class="cards-grid" style="margin-top: 2rem;">
+      <article class="card">
+        <h3>Direct Links</h3>
+        <p>Reach out or check my latest repositories and updates:</p>
+        <ul class="footer-links">
+          <li>
+            <a href="https://github.com/AbdullahAlNoman860" target="_blank" rel="noopener noreferrer">
+              GitHub: AbdullahAlNoman860
+            </a>
+          </li>
+          <li>
+            <a href="https://www.facebook.com/abdullah.al.noman858/" target="_blank" rel="noopener noreferrer">
+              Facebook: abdullah.al.noman858
+            </a>
+          </li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h3>Send a Message</h3>
+        <form id="contact-form" class="contact-form">
+          <input type="text" id="sender-name" name="name" placeholder="Your name" required />
+          <input type="email" id="sender-email" name="email" placeholder="Your email" required />
+          <textarea id="sender-message" name="message" rows="4" placeholder="Write your message..." required></textarea>
+          <button type="submit" class="btn btn-primary btn-sm">Send Message</button>
+          <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </article>
+    </div>
+  </div>
+</section>
+{% endblock %}
